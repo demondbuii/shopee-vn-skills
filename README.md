@@ -19,8 +19,9 @@ Tải hoặc clone kho này:
     git clone https://github.com/demondbuii/shopee-vn-skills.git
 
 Chép thư mục của skill cần dùng từ skills/ vào thư mục skill cá nhân của Codex:
-- Windows: $env:USERPROFILE\.codex\skills
-- macOS/Linux: ~/.codex/skills
+
+- Windows: `$env:USERPROFILE\.codex\skills`
+- macOS/Linux: `~/.codex/skills`
 
 Nếu đã có skill trùng tên, sao lưu và đối chiếu trước khi thay thế. Có thể cần mở cuộc trò chuyện mới để Codex nhận danh sách cập nhật. Skill gọi được bằng tên có dấu $ ở đầu.
 
