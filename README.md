@@ -63,7 +63,4 @@ Dự án cộng đồng độc lập; không phải sản phẩm chính thức c
 
 ## Nguồn và giấy phép
 
-Điều chỉnh từ [djgun2233/shopee-ecommerce-skills](https://github.com/djgun2233/shopee-ecommerce-skills/tree/36d9006374d90633427b3c79eb8d013460174dc6), bản nguồn MIT. Xem [NOTICE](NOTICE.md) và LICENSE trong từng skill.
-Các cải tiến trong kho này được phân phối theo [MIT](LICENSE).
-
 Duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
