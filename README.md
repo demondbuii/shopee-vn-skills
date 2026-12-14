@@ -4,6 +4,10 @@
 
 Dành cho người làm nội dung sản phẩm và vận hành gian hàng: bám đúng SKU, thông số có căn cứ, tiếng Việt tự nhiên và đầu ra dùng được trong công việc.
 
+## Phát triển và điều chỉnh cho Việt Nam
+
+Bản Việt Nam do **demondbuii** phát triển và điều chỉnh từ nền tảng mã nguồn mở, tập trung vào công việc nội dung sản phẩm trên Shopee Việt Nam: hướng dẫn bằng tiếng Việt, kiểm tra dữ kiện và thông tin còn thiếu, kiểm soát nội dung theo SKU, phụ trợ đếm ký tự Unicode và ví dụ giao việc thực tế.
+
 ## Các skill
 
 | Skill | Làm gì |
@@ -61,6 +65,8 @@ Tham khảo thêm [bộ vận hành e-commerce Việt Nam](https://github.com/de
 
 Dự án cộng đồng độc lập; không phải sản phẩm chính thức của Shopee hoặc OpenAI. Skill hỗ trợ chuẩn bị nội dung, không bảo đảm kết quả kinh doanh hoặc tự cấp quyền đăng bán.
 
-## Nguồn và giấy phép
+## Ghi nhận và giấy phép
 
-Duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
+Thông tin ghi nhận nằm trong [NOTICE](NOTICE.md). Thông báo bản quyền và giấy phép MIT của phần kế thừa được giữ trong tệp LICENSE của từng skill. Phần phát triển và tài liệu bổ sung của bản Việt Nam được phân phối theo [MIT](LICENSE).
+
+Phát triển và duy trì bản Việt Nam: [demondbuii](https://github.com/demondbuii).
