@@ -1,21 +1,50 @@
 # Shopee VN Skills
 
-**Từ ảnh thật và thông số sản phẩm đến bộ nội dung Shopee rõ ràng, nhất quán.**
-**Turn real product photos and verified specifications into clear, consistent Shopee listings.**
+**Ba skill cho Shopee Việt Nam: từ ảnh thật và dữ kiện đúng SKU đến ảnh, tiêu đề và mô tả có thể kiểm tra trước khi đăng.**
 
-[Tiếng Việt](#tiếng-việt) · [English](#english)
+**Three skills for Shopee Vietnam: turn real photos and SKU facts into product images, titles and descriptions you can review before publishing.**
+
+[Tiếng Việt](#tiếng-việt) · [English](#english) · [Bài giới thiệu / Introduction](INTRODUCTION.vi-en.md)
 
 ## Tiếng Việt
 
-### Dành cho người làm nội dung và vận hành Shopee Việt Nam
+### Bộ này giải quyết việc gì?
 
-Một SKU mới thường kéo theo ba việc: chuẩn bị ảnh, đặt tên và viết mô tả. **Shopee VN Skills** giúp bạn giao từng việc cho Codex theo quy trình rõ ràng, với dữ liệu cần cung cấp và đầu ra có thể kiểm tra.
+Ra mắt một mã hàng (SKU) hoặc sửa một listing — trang thông tin sản phẩm — thường phải làm lại cả ảnh, tên và mô tả. **Shopee VN Skills** chia công việc thành ba skill độc lập: cài riêng, gọi riêng hoặc dùng nối tiếp trong Codex.
 
-Skill là bộ hướng dẫn để AI biết cần hỏi gì, xử lý thế nào và trả kết quả ra sao. Bạn có thể cài riêng từng skill và giao việc bằng tiếng Việt.
+Skill là bộ hướng dẫn cho AI về đầu vào, cách xử lý, tiêu chí kiểm tra và kết quả cần bàn giao. Bạn giao việc bằng tiếng Việt và dùng ảnh, thông số thực tế của sản phẩm.
+
+### Từ vấn đề hằng ngày đến kết quả nhận được
+
+| Việc thường gặp | Cách bộ skill hỗ trợ | Kết quả để bạn kiểm tra |
+|---|---|---|
+| Ảnh đẹp nhưng nhầm màu, nhãn hoặc số món | Lập kế hoạch ảnh theo đúng SKU, dùng ảnh thật làm tham chiếu và kiểm tra từng hình | Bộ ảnh theo vai trò, tệp thành phẩm và danh sách chi tiết chưa đạt |
+| Tên sản phẩm dài, lặp từ hoặc lẫn thông số biến thể | Sắp xếp thông tin theo cách khách nhận diện hàng; kiểm tra dữ kiện và độ dài | Tiêu đề chính/tên ngắn khi phù hợp, số ký tự và điểm cần xác nhận |
+| Mô tả thiếu ý hoặc thêm công dụng không có chứng cứ | Chuyển đặc tính đã xác nhận thành lợi ích cụ thể; tách quy cách và phân loại | Bản mô tả dùng được, số ký tự và ghi chú thiếu/mâu thuẫn tách riêng |
+| Nhiều SKU dễ bị trộn thông tin | Giữ mã hàng/biến thể và nguồn dữ kiện riêng trong quá trình làm | Nội dung phân theo từng SKU, không gộp đặc điểm của hàng khác |
+
+### Danh sách skill và sản phẩm bàn giao
+
+| Skill | Công việc | Bàn giao chính |
+|---|---|---|
+| [shopee-vn-product-imagegen](skills/shopee-vn-product-imagegen/SKILL.md) | Tạo/chỉnh ảnh bìa, tính năng, kích thước, biến thể, bối cảnh | Kế hoạch ảnh, các tệp ảnh đã kiểm tra và phần cần xử lý tiếp |
+| [shopee-vn-product-title](skills/shopee-vn-product-title/SKILL.md) | Viết mới hoặc chuẩn hóa tiêu đề theo dữ kiện | Tiêu đề, số ký tự; bảng theo SKU khi làm hàng loạt |
+| [shopee-vn-product-description](skills/shopee-vn-product-description/SKILL.md) | Viết/chỉnh mô tả theo nhu cầu người mua Việt Nam | Bản copy hoàn chỉnh, số ký tự và điểm chưa đủ căn cứ |
+
+### Luồng làm việc
+
+**Hồ sơ sản phẩm → ảnh / tiêu đề / mô tả → đối chiếu cùng SKU → kiểm tra trước khi đăng.**
+
+Ba nhánh có thể làm độc lập hoặc song song khi đủ dữ liệu. Sửa một tiêu đề không buộc phải tạo lại ảnh. Nếu cần thêm phí, giá, quảng cáo hoặc tồn kho, nối với [E-commerce VN Agent Skills](https://github.com/demondbuii/ecom-vn-agent-skills).
+
+Không áp bộ ảnh, độ dài tiêu đề hoặc số mục mô tả cố định cho mọi mặt hàng. Tệp ảnh thực tế phụ thuộc công cụ tạo/chỉnh ảnh của môi trường; đây không phải dịch vụ tự đăng bán hoặc cam kết thứ hạng.
 
 ### Phần tôi phát triển cho Việt Nam
 
 Bản Việt Nam do **demondbuii** phát triển và điều chỉnh trên nền tảng mã nguồn mở. Tôi tập trung vào hướng dẫn tiếng Việt, kiểm tra dữ kiện theo từng SKU/biến thể, chỉ rõ thông tin thiếu hoặc mâu thuẫn, bổ sung công cụ đếm ký tự Unicode và ví dụ giao việc phù hợp với vận hành Shopee Việt Nam.
+
+<details>
+<summary>Xem dữ liệu cần cung cấp và câu lệnh mẫu cho từng skill</summary>
 
 ### 1. Ảnh sản phẩm — giúp khách nhìn đúng món hàng
 
@@ -53,9 +82,24 @@ Dùng $shopee-vn-product-title viết một tiêu đề chính và một bản n
 Dùng $shopee-vn-product-description viết lại mô tả theo dữ liệu và mẫu shop đính kèm. Tách rõ phân loại, thông số và lưu ý mua; đánh dấu phần chưa đủ dữ liệu.
 ```
 
+</details>
+
 ### Bắt đầu với một SKU
 
 Chuẩn bị ảnh đúng hàng, mã SKU/biến thể, thông số, quy cách bộ và mẫu nội dung mong muốn. Sau đó giao việc theo thứ tự **ảnh → tiêu đề → mô tả**, rồi đối chiếu cả ba phần trước khi đăng.
+
+### Bạn sẽ nhận dạng tệp nào?
+
+Ảnh được giao bằng tệp hình và đường dẫn; tiêu đề/mô tả được giao bằng bản copy sạch, số ký tự và ghi chú kiểm tra riêng. Với nhiều SKU, có thể dùng bảng theo từng mã hàng qua công cụ bảng tính có trong phiên. Việc tạo ảnh cần công cụ ảnh của môi trường, không có script trong kho tự tạo toàn bộ ảnh.
+
+Hai helper PowerShell hỗ trợ kiểm tra độ dài. Chạy từ thư mục gốc của kho, ví dụ:
+
+```text
+pwsh -NoProfile -File skills/shopee-vn-product-title/scripts/Measure-Copy.ps1 -Text 'Bình giữ nhiệt Shop B 500 ml' -MaxChars 100
+pwsh -NoProfile -File skills/shopee-vn-product-description/scripts/Measure-Copy.ps1 -InputFile './mo-ta.txt'
+```
+
+`mo-ta.txt` là tệp UTF-8 bạn chuẩn bị. Số 100 chỉ là mục tiêu biên tập minh họa, không phải giới hạn hiện hành của Shopee.
 
 ### Cài trong Codex
 
@@ -98,15 +142,43 @@ Dự án cộng đồng độc lập, không phải sản phẩm chính thức c
 
 ## English
 
-### Built for product content teams and Shopee operators in Vietnam
+### What does this collection solve?
 
-A new SKU usually means three jobs: preparing images, writing a title and building a description. **Shopee VN Skills** helps you brief Codex for each job with clear inputs and outputs you can review.
+Launching a SKU or updating a listing often means revisiting its images, title and description. **Shopee VN Skills** separates those jobs into three independent skills: install one, invoke one or connect them in Codex.
 
-A skill is a set of instructions that guides AI on what to ask, how to work and what to deliver. Install only the skills you need. The workflows are designed for Vietnamese product content.
+A skill guides AI through the inputs, working steps, review criteria and deliverables. These workflows use Vietnamese instructions, real product photos and verified specifications.
+
+### From daily problems to reviewable results
+
+| Common problem | How the skills help | What you can review |
+|---|---|---|
+| Attractive visuals show the wrong color, label or item count | Plan images around the actual SKU, use real photos as references and review each result | Images by role, final files and details still needing correction |
+| Titles are repetitive, too long or mix variant facts | Arrange facts around product recognition and check facts and length | A main/short title where appropriate, character counts and unresolved facts |
+| Descriptions omit key information or invent benefits | Connect verified features to practical benefits and separate variants/set contents | Usable copy, character counts and separate missing/conflicting-fact notes |
+| Batch work mixes facts across SKUs | Keep product/variant identifiers and evidence separate | SKU-specific content without borrowing another product’s attributes |
+
+### Skills and deliverables
+
+| Skill | Job | Main deliverables |
+|---|---|---|
+| [shopee-vn-product-imagegen](skills/shopee-vn-product-imagegen/SKILL.md) | Create/edit cover, feature, dimension, variant and usage-scene images | Image plan, reviewed image files and remaining issues |
+| [shopee-vn-product-title](skills/shopee-vn-product-title/SKILL.md) | Write or standardize titles using product facts | Titles and character counts; a SKU table for batch work |
+| [shopee-vn-product-description](skills/shopee-vn-product-description/SKILL.md) | Write/edit descriptions for Vietnamese shoppers | Finished copy, character counts and unsupported/missing facts |
+
+### Workflow
+
+**Product facts → images / title / description → cross-check the same SKU → review before publishing.**
+
+The three branches can run independently or in parallel when inputs are ready. Editing a title does not require regenerating images. For fees, pricing, ads or stock planning, connect with [E-commerce VN Agent Skills](https://github.com/demondbuii/ecom-vn-agent-skills).
+
+Image counts, title lengths and description sections are not fixed universally. Actual image files depend on available generation/editing tools. This is not an automatic publishing service or a ranking guarantee.
 
 ### What I developed for Vietnam
 
 **demondbuii** developed and adapted this Vietnam edition on an open-source foundation. My contributions focus on Vietnamese instructions, SKU and variant fact checks, missing or conflicting information, Unicode character-count helpers and practical briefs for Shopee Vietnam operations.
+
+<details>
+<summary>Inputs and sample prompts for each skill</summary>
 
 ### 1. Product images — show customers the actual product
 
@@ -144,9 +216,24 @@ Use $shopee-vn-product-title to write one main title and one short version. Repo
 Use $shopee-vn-product-description to rewrite this description from the attached facts and shop template. Separate variants, specifications and purchase notes; flag missing information.
 ```
 
+</details>
+
 ### Start with one SKU
 
 Prepare real product photos, SKU/variant IDs, specifications, set contents and your preferred content format. Work through **images → title → description**, then check that all three match before publishing.
+
+### What file formats will you receive?
+
+Images are delivered as image files and paths. Titles/descriptions are clean copy with character counts and separate review notes. Batch requests can use a SKU table through spreadsheet tools available in the session. Image generation requires your environment’s image tools; the repository has no script that generates the entire image set on its own.
+
+Two PowerShell helpers support length checks. From the repository root, for example:
+
+```text
+pwsh -NoProfile -File skills/shopee-vn-product-title/scripts/Measure-Copy.ps1 -Text 'Bình giữ nhiệt Shop B 500 ml' -MaxChars 100
+pwsh -NoProfile -File skills/shopee-vn-product-description/scripts/Measure-Copy.ps1 -InputFile './mo-ta.txt'
+```
+
+Prepare `mo-ta.txt` as a UTF-8 file. The number 100 is an illustrative editorial target, not Shopee’s current platform limit.
 
 ### Install in Codex
 
